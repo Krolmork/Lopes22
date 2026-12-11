@@ -1,4 +1,4 @@
-### Hi there, I'm Lopes! 👋
+### Hi there, I'm Krol! 👋
 
 I'm a **tech apprentice** and an enthusiastic builder diving deep into software development, automation, and *open source* culture. I love learning hands-on: taking systems apart, writing scripts to solve real problems, and connecting different tools to bring creative projects to life.
 
@@ -32,7 +32,7 @@ I'm still early in my tech journey, so every repository here is part of my learn
 <summary>🇧🇷 <b>Ler em Português Brasileiro (Clique para expandir)</b></summary>
 <br>
 
-### Olá, eu sou o Lopes! 👋
+### Olá, eu sou o Krol! 👋
 
 Sou um **jovem aprendiz na área de tecnologia** e um verdadeiro **entusiasta** de desenvolvimento, automação e cultura *open source*. Gosto de aprender colocando a mão na massa: desmontando sistemas, criando scripts para resolver problemas reais e conectando ferramentas diferentes para dar vida a projetos criativos.
 
